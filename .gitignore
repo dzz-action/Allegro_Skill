@@ -1,0 +1,7 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Python runtime (recreate per export_interactive_html_bom/README_runtime.md)
+export_interactive_html_bom/tools/.venv/

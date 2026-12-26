@@ -1,0 +1,28 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 40 10
+HEADER "Route Equal Spacing Line"
+
+TILE
+
+TEXT "Draw line across routes."
+TLOC 7 2
+ENDTEXT
+
+TEXT "Cancel to stop."
+TLOC 10 4
+ENDTEXT
+
+TEXT " "
+TLOC 30 4
+ENDTEXT
+
+FIELD Select_button
+FLOC 9 6
+MENUBUTTON "Line Select" 15 2
+ENDFIELD
+
+ENDTILE
+
+ENDFORM

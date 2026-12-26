@@ -1,0 +1,28 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 40 10
+HEADER "Cut Line/Copper"
+
+TILE
+
+TEXT "Pick two cut points."
+TLOC 9 2
+ENDTEXT
+
+TEXT "Cancel to stop."
+TLOC 10 4
+ENDTEXT
+
+TEXT " "
+TLOC 30 4
+ENDTEXT
+
+FIELD Start_button
+FLOC 9 6
+MENUBUTTON "Start Cut" 15 2
+ENDFIELD
+
+ENDTILE
+
+ENDFORM

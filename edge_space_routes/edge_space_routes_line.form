@@ -1,0 +1,29 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 44 12
+HEADER "Route Edge Spacing Line"
+
+TILE
+
+TEXT "Draw line across routes."
+TLOC 8 2
+ENDTEXT
+
+TEXT "Edge gap (mil)"
+TLOC 6 5
+ENDTEXT
+
+FIELD gap_mil
+FLOC 22 5
+STRFILLIN 10 10
+ENDFIELD
+
+FIELD Select_button
+FLOC 14 8
+MENUBUTTON "Line Select" 15 2
+ENDFIELD
+
+ENDTILE
+
+ENDFORM

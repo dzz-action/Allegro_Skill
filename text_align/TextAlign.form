@@ -1,0 +1,81 @@
+FILE_TYPE=FORM_DEFN VERSION=2
+FORM
+FIXED
+PORT 36 20
+HEADER "Text Align"
+
+TILE
+
+TEXT "Align selected text."
+TLOC 9 3
+ENDTEXT
+
+FIELD Left_icon
+FLOC 4 7
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/left_align_vspace.bmp"
+ENDFIELD
+
+FIELD Right_icon
+FLOC 16 7
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/right_align_vspace.bmp"
+ENDFIELD
+
+FIELD CenterV_icon
+FLOC 28 7
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/center_align_vspace.bmp"
+ENDFIELD
+
+FIELD Left_button
+FLOC 4 8
+MENUBUTTON "Left" 6 2
+ENDFIELD
+
+FIELD Right_button
+FLOC 16 8
+MENUBUTTON "Right" 6 2
+ENDFIELD
+
+FIELD CenterV_button
+FLOC 28 8
+MENUBUTTON "Vert" 6 2
+ENDFIELD
+
+FIELD Top_icon
+FLOC 4 11
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/top_align_hspace.bmp"
+ENDFIELD
+
+FIELD Bottom_icon
+FLOC 16 11
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/bottom_align_hspace.bmp"
+ENDFIELD
+
+FIELD CenterH_icon
+FLOC 28 11
+FSIZE 6 4
+THUMBNAIL "C:/User Files/Cadence/Allegro/component_align/icons/center_align_hspace.bmp"
+ENDFIELD
+
+FIELD Top_button
+FLOC 4 12
+MENUBUTTON "Top" 6 2
+ENDFIELD
+
+FIELD Bottom_button
+FLOC 16 12
+MENUBUTTON "Bottom" 6 2
+ENDFIELD
+
+FIELD CenterH_button
+FLOC 28 12
+MENUBUTTON "Horiz" 6 2
+ENDFIELD
+
+ENDTILE
+
+ENDFORM
